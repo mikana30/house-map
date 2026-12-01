@@ -28,11 +28,172 @@
       "layer": "utility",
       "name": "Main breaker panel",
       "floor": "basement",
-      "x": 1141,
-      "y": 128,
-      "photo": null,
-      "notes": "Primary electric panel, in the basement. Square D Homeline load center. Breakers 17, 19, 21, 23, 25 and 27 are 20 A single-pole Homeline breakers (HOM120), and breaker 29 is 15 A. None of these is an AFCI or GFCI breaker. Floor-heat circuits: the owner said in November 2026 that GFCI breakers are already in the panel, but nobody has checked at the panel yet. If they are missing, the planned part is the Square D HOM120GFI (HOM115GFI for a 15 A circuit). Room within the basement: not recorded yet.",
-      "directory": []
+      "x": 1122,
+      "y": 148,
+      "photo": "img/items/breaker-panel-20261201.jpg",
+      "notes": "Main electric panel, in the basement, in the small wiring closet in the theater's northeast (back-left) corner, entered from the theater. Square D Homeline load center, cat. no. HOMC40UC (40 spaces), with a 200 A main breaker. A mechanical generator interlock kit is fitted: a sliding plate between the 200 A main and the 50 A two-pole generator breaker in spaces 2 and 4, so the main and the generator breaker can never be on together. A door sticker says a portable generator is on site and the generator inlet is at the back of the building. Map spot: on the closet wall across from the closet door (owner, 12/1/2026). The plan does not show the closet door; the spot assumes the door is on the closet's south side, facing into the theater. Directory below is typed from the handwritten door label (photo 12/1/2026); amps are read off the breaker handles. The two 'Floor Heaters' breakers (32 and 34) are WRONG per the owner (12/1/2026): one of them feeds the washer, the other is unknown, and which is which is unknown. The real floor-heat circuits are on the theater sub-panel in the same closet (its door lists Floor Heater and a second heater). Door label vs breakers: spaces 2/4 are labelled AC Unit but hold the generator breaker; spaces 33/35 are labelled Basement Lights and Garage Lights but hold one 100 A two-pole breaker (what it feeds is unchecked). No breaker in the photo shows an AFCI/GFCI test button.",
+      "directory": [
+        {
+          "breaker": "1, 3",
+          "amps": 100,
+          "label": "100 Amp Upstairs Sub Panel"
+        },
+        {
+          "breaker": "2, 4",
+          "amps": 50,
+          "label": "AC Unit (as written on the door; this breaker carries a GENERATOR BREAKER sticker and sits under the generator interlock plate)"
+        },
+        {
+          "breaker": "5, 7",
+          "amps": 30,
+          "label": "Clothes Dryer"
+        },
+        {
+          "breaker": "6, 8",
+          "amps": 50,
+          "label": "AC Unit"
+        },
+        {
+          "breaker": "9, 11",
+          "amps": 30,
+          "label": "Water Heater"
+        },
+        {
+          "breaker": "10, 12",
+          "amps": 30,
+          "label": "Range"
+        },
+        {
+          "breaker": 13,
+          "amps": 20,
+          "label": "Fridge"
+        },
+        {
+          "breaker": "14, 16",
+          "amps": 30,
+          "label": "Well Pump"
+        },
+        {
+          "breaker": 15,
+          "amps": 20,
+          "label": "Garage Outlets"
+        },
+        {
+          "breaker": 17,
+          "amps": 20,
+          "label": "Island Dishwasher"
+        },
+        {
+          "breaker": "18, 20",
+          "amps": 20,
+          "label": "Furnace (two-pole; row 20 on the door is blank)"
+        },
+        {
+          "breaker": 19,
+          "amps": 20,
+          "label": "Nook Outlets"
+        },
+        {
+          "breaker": 21,
+          "amps": 20,
+          "label": "Dining Room"
+        },
+        {
+          "breaker": 22,
+          "amps": 20,
+          "label": "Microwave"
+        },
+        {
+          "breaker": 23,
+          "amps": 20,
+          "label": "Great Rm. Outlets"
+        },
+        {
+          "breaker": 24,
+          "amps": 20,
+          "label": "Laundry Rm"
+        },
+        {
+          "breaker": 25,
+          "amps": 20,
+          "label": "Outlets"
+        },
+        {
+          "breaker": 26,
+          "amps": 20,
+          "label": "Outlets"
+        },
+        {
+          "breaker": 27,
+          "amps": 20,
+          "label": "Den"
+        },
+        {
+          "breaker": 28,
+          "amps": 20,
+          "label": "Outlets"
+        },
+        {
+          "breaker": 29,
+          "amps": 15,
+          "label": "Hall & Bath Lights"
+        },
+        {
+          "breaker": 30,
+          "amps": 20,
+          "label": "Bath 1st Fl Outlets"
+        },
+        {
+          "breaker": 31,
+          "amps": 15,
+          "label": "Kitchen Lights"
+        },
+        {
+          "breaker": 32,
+          "amps": 20,
+          "label": "Floor Heaters: WRONG per owner 12/1/2026: door label says floor heaters, but one of breakers 32 and 34 feeds the washer and the other is unknown; which is which is unknown"
+        },
+        {
+          "breaker": 33,
+          "amps": 100,
+          "label": "Basement Lights (door label; the breaker in 33 and 35 is one 100 A two-pole, which does not match this label)"
+        },
+        {
+          "breaker": 34,
+          "amps": 20,
+          "label": "Floor Heaters: WRONG per owner 12/1/2026: door label says floor heaters, but one of breakers 32 and 34 feeds the washer and the other is unknown; which is which is unknown"
+        },
+        {
+          "breaker": 35,
+          "amps": 100,
+          "label": "Garage Lights (door label; same 100 A two-pole as 33)"
+        },
+        {
+          "breaker": 36,
+          "amps": 15,
+          "label": "Water Softener"
+        },
+        {
+          "breaker": 37,
+          "amps": 20,
+          "label": "Floor Recpt."
+        },
+        {
+          "breaker": 38,
+          "amps": 15,
+          "label": "Great Rm Foyer"
+        },
+        {
+          "breaker": 39,
+          "amps": 15,
+          "label": "(unclear) & (unclear): handwriting not legible in the photo"
+        },
+        {
+          "breaker": 40,
+          "amps": 15,
+          "label": "1st Fl Study"
+        }
+      ]
     },
     {
       "id": "mech-room",
@@ -140,9 +301,65 @@
       "floor": "basement",
       "x": 1103,
       "y": 171,
-      "photo": null,
-      "notes": "Electrical sub-panel in the basement theater. This is a separate panel from the main breaker panel. Brand, model, breaker sizes and the circuits it feeds: not recorded yet.",
-      "directory": []
+      "photo": "img/items/electrical-sub-panel-b16f-20261201.jpg",
+      "notes": "Theater sub-panel, in the basement, in the same small wiring closet in the theater's northeast (back-left) corner as the main panel. Which wall of the closet it is on is not recorded; the map spot is approximate. Square D Homeline load center, cat. no. HOMC12UC (12 spaces), series S01; no main breaker shows in the photo. Directory below is typed from the handwritten door label (photo 12/1/2026); amps are read off the breaker handles. This panel has the real floor-heat circuits (owner, 12/1/2026: 'The small panel is where the actual things are'): 11 Floor Heater and 9 '... Heater' (first word not legible). The main panel's two 'Floor Heaters' breakers (32 and 34) are mislabelled: one feeds the washer, the other is unknown. A RADON FAN CIRCUIT sticker sits on the line between rows 2 and 4 of the door label, so which breaker feeds the radon fan is unclear. Breaker 8 (15 A) and the 50 A two-pole in 10/12 have no label. GFCI: the owner said in November 2026 that GFCI breakers are already in place for the floor heat; in the 12/1 photo breakers 9 and 11 look like standard HOM breakers with no test button, so that is not confirmed. If they are missing, the planned part is the Square D HOM120GFI (HOM115GFI for a 15 A circuit).",
+      "directory": [
+        {
+          "breaker": 1,
+          "amps": 15,
+          "label": "Great Rm Lts"
+        },
+        {
+          "breaker": 2,
+          "amps": 20,
+          "label": "Bath GFI"
+        },
+        {
+          "breaker": 3,
+          "amps": 15,
+          "label": "Kit Lt / Dinning Lt (spelled so on the door)"
+        },
+        {
+          "breaker": 4,
+          "amps": 20,
+          "label": "Kit GFI"
+        },
+        {
+          "breaker": 5,
+          "amps": 15,
+          "label": "TV Rm"
+        },
+        {
+          "breaker": 6,
+          "amps": 20,
+          "label": "Kit GFI"
+        },
+        {
+          "breaker": 7,
+          "amps": 20,
+          "label": "Fountain"
+        },
+        {
+          "breaker": 8,
+          "amps": 15,
+          "label": "(no label)"
+        },
+        {
+          "breaker": 9,
+          "amps": 20,
+          "label": "(unclear) Heater: first word faded, not legible in the photo"
+        },
+        {
+          "breaker": "10, 12",
+          "amps": 50,
+          "label": "(no label; two-pole)"
+        },
+        {
+          "breaker": 11,
+          "amps": 20,
+          "label": "Floor Heater"
+        }
+      ]
     },
     {
       "id": "upstairs-electrical-panel-4b98",
