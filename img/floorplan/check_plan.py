@@ -24,8 +24,10 @@ SKIP = {"passage"}                     # tiny connectors
 
 
 def refresh():
-    svg = subprocess.run(["ssh", "-o", "ConnectTimeout=10", "mikana@uriel",
-                          "curl -s http://127.0.0.1:8093/api/map"], capture_output=True, text=True, timeout=60).stdout
+    cmd = ["curl", "-s", "-m", "20", "http://127.0.0.1:8093/api/map"]
+    if os.uname().nodename != "uriel":   # on uriel itself, fetch directly (it has no ssh key to itself)
+        cmd = ["ssh", "-o", "ConnectTimeout=10", "mikana@uriel", " ".join(cmd)]
+    svg = subprocess.run(cmd, capture_output=True, text=True, timeout=60).stdout
     if "<svg" not in svg:
         sys.exit("couldn't fetch the vacuum map from uriel")
     gs = [m.end() for m in re.finditer(r'<g class="[^"]*"[^>]*>', svg)]
