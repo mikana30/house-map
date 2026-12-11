@@ -43,7 +43,7 @@ for k,p in R.items(): b+=poly(p,FILL[k],"#777",2)
 b+=poly(R["up"],"url(#st)","#555",2)+poly(R["down"],"url(#st)","#555",2)
 # openings (no wall) and doors (red)
 b+=gap(553,441,615,441)            # hall opens into family room
-b+=gap(646,545,646,670)            # wide opening foyer -> front room
+b+=gap(646,518,646,654)            # wide opening foyer -> sitting room: west wall is ~2 ft of wall at each end, rest open (Mike 2026-12-11)
 b+=gap(668,420,745,420,"door")     # pantry double doors face the walkway
 b+=gap(768,420,810,420)            # passage open to the walkway
 b+=gap(768,487,810,487)            # doorway: kitchen walkway -> sitting room (east of the pantry)
