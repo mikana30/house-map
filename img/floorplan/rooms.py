@@ -41,6 +41,7 @@ b=poly(porch,"#dfeee0","#6a9a6c",3)+poly(gar,"#e9e3d6","#222",4)
 for p in [core,fam,bump]: b+=poly(p,"#222","#222",14)   # exterior wall (inner half gets covered)
 for k,p in R.items(): b+=poly(p,FILL[k],"#777",2)
 b+=poly(R["up"],"url(#st)","#555",2)+poly(R["down"],"url(#st)","#555",2)
+b+='<rect x="388" y="240" width="22" height="80" fill="#c9b8a6" stroke="#7a6a5a" stroke-width="2"/>'+T(442,312,"fireplace",11,"normal","#555")  # propane fireplace, west wall, above the basement one (Mike markup 2026-12-15)
 # openings (no wall) and doors (red)
 b+=gap(553,441,615,441)            # hall opens into family room
 b+=gap(646,518,646,654)            # wide opening foyer -> sitting room: west wall is ~2 ft of wall at each end, rest open (Mike 2026-12-11)

@@ -233,10 +233,21 @@
       "layer": "climate",
       "name": "Thermostat: main floor",
       "floor": "main",
-      "x": 779,
-      "y": 452,
+      "x": 773,
+      "y": 455,
       "photo": null,
-      "notes": "On the wall in the Pantry on the main floor. Honeywell T5 smart thermostat. Since November 2026 it has used the Resideo Connect (First Alert) app, and Home Assistant also runs its schedule. Brand of the HVAC unit it controls: not recorded yet.",
+      "notes": "On the wall in the small space just east of the pantry (between the pantry, the walkway, the back hall and the bath), not inside the pantry (owner markup, 12/15/2026). Honeywell T5 smart thermostat. Since November 2026 it has used the Resideo Connect (First Alert) app, and Home Assistant also runs its schedule. Brand of the HVAC unit it controls: not recorded yet.",
+      "directory": []
+    },
+    {
+      "id": "fireplace-main",
+      "layer": "climate",
+      "name": "Propane fireplace",
+      "floor": "main",
+      "x": 399,
+      "y": 280,
+      "photo": null,
+      "notes": "Propane gas fireplace on the west wall of the family room, directly above the basement fireplace bump-out (owner markup, 12/15/2026). Make/model and BTU rating: not recorded yet.",
       "directory": []
     },
     {
